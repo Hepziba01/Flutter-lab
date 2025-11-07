@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "877185490609",
+    "project_id": "product-updater-84edf",
+    "storage_bucket": "product-updater-84edf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877185490609:android:9ccf4d412328b7fbeacc90",
+        "android_client_info": {
+          "package_name": "com.example.product"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtjL4Ohcq2RaAUXMINGuPA6-NTNyM63JQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
